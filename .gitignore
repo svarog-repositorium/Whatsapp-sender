@@ -1,0 +1,12 @@
+# Залежності (встановлюються через start.bat / npm install)
+node_modules/
+package-lock.json
+
+# Сесія WhatsApp — ключ до акаунта, НІКОЛИ не комітити
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Особисті дані користувача
+settings.json
+stats.json
+помилка-знімок.png
